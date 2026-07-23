@@ -1,0 +1,136 @@
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   PORTADA
+========================== */
+
+#inicio{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+        url("../assets/images/portada.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+
+.overlay{
+
+    max-width:900px;
+
+    padding:20px;
+
+    animation:fadeIn 2s;
+
+}
+
+.overlay h2{
+
+    color:#d4af37;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.overlay h1{
+
+    font-size:72px;
+
+    margin-bottom:20px;
+
+}
+
+.overlay span{
+
+    color:#d4af37;
+
+}
+
+.overlay p{
+
+    font-size:30px;
+
+    margin-bottom:40px;
+
+}
+
+#abrir{
+
+    padding:18px 50px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#d4af37;
+
+    color:white;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+#abrir:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 30px rgba(212,175,55,.6);
+
+}
+
+/* ==========================
+   ANIMACIONES
+========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
