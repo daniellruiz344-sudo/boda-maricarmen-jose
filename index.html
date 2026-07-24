@@ -2,33 +2,522 @@
 <html lang="es">
 
 <head>
+    
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maricarmen &amp; José Armando</title>
 
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Invitación de boda de Maricarmen y José Armando"
+    >
+
+    <title>Maricarmen & José Armando | Nuestra Boda</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Estilos -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/petals.css">
+    <link rel="stylesheet" href="css/countdown.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 
 <body>
 
-    <section id="inicio">
+    <!-- ==========================================
+         NAVEGACIÓN DE LAS 6 HOJAS
+    =========================================== -->
 
-        <div class="overlay">
+    <nav
+        class="navegacion-hojas"
+        aria-label="Navegación de la invitación"
+    >
 
-            <h2>¡Nos Casamos!</h2>
+        <button
+            class="punto-navegacion activo"
+            type="button"
+            data-destino="portada"
+            aria-label="Ir a la hoja 1"
+        ></button>
 
-            <h1>Maricarmen <span>&amp;</span> José Armando</h1>
+        <button
+            class="punto-navegacion"
+            type="button"
+            data-destino="invitacion"
+            aria-label="Ir a la hoja 2"
+        ></button>
 
-            <p>26 de diciembre de 2026</p>
+        <button
+            class="punto-navegacion"
+            type="button"
+            data-destino="hoja-3"
+            aria-label="Ir a la hoja 3"
+        ></button>
 
-            <button id="abrir">
-                Abrir Invitación
+        <button
+            class="punto-navegacion"
+            type="button"
+            data-destino="hoja-4"
+            aria-label="Ir a la hoja 4"
+        ></button>
+
+        <button
+            class="punto-navegacion"
+            type="button"
+            data-destino="hoja-5"
+            aria-label="Ir a la hoja 5"
+        ></button>
+
+        <button
+            class="punto-navegacion"
+            type="button"
+            data-destino="hoja-6"
+            aria-label="Ir a la hoja 6"
+        ></button>
+
+    </nav>
+
+    <!-- ==========================================
+         CONTENIDO PRINCIPAL
+    =========================================== -->
+
+    <main>
+
+        <!-- ======================================
+             HOJA 1 — PORTADA
+        ======================================= -->
+
+        <section
+            class="portada"
+            id="portada"
+            data-hoja="1"
+        >
+
+            <div class="portada-overlay"></div>
+
+            <div
+                class="destellos"
+                id="destellos"
+                aria-hidden="true"
+            ></div>
+
+            <div
+                class="petalos"
+                id="petalos"
+                aria-hidden="true"
+            ></div>
+
+            <div class="portada-contenido">
+
+                <p class="portada-subtitulo animacion-entrada">
+                    ¡Nos Casamos!
+                </p>
+
+                <h1
+                    class="portada-nombres animacion-entrada retraso-1"
+                >
+                    Maricarmen
+
+                    <span class="portada-y">&</span>
+
+                    José Armando
+                </h1>
+
+                <p
+                    class="portada-fecha animacion-entrada retraso-2"
+                >
+                    26 de diciembre de 2026
+                </p>
+
+                <button
+                    class="boton-principal animacion-entrada retraso-3"
+                    id="botonAbrir"
+                    type="button"
+                >
+                    Abrir invitación
+                </button>
+
+            </div>
+
+            <button
+                class="boton-musica"
+                id="botonMusica"
+                type="button"
+                aria-label="Activar o pausar música"
+            >
+                ♫
             </button>
+
+        </section>
+
+
+        <!-- ======================================
+             HOJA 2 — BIENVENIDA
+        ======================================= -->
+
+        <section
+            class="hoja hoja-2"
+            id="invitacion"
+            data-hoja="2"
+        >
+
+            <div class="hoja-overlay"></div>
+
+            <div class="hoja-contenido">
+
+                <!-- Fotografía pendiente -->
+
+                <p class="hoja-etiqueta">
+                    Nuestra historia continúa
+                </p>
+
+                <h2 class="hoja-titulo">
+                    Bienvenidos a nuestra boda
+                </h2>
+
+                <p class="hoja-texto">
+                    Hay momentos en la vida que son especiales por sí solos,
+                    pero compartirlos con las personas que queremos los
+                    convierte en recuerdos inolvidables.
+                </p>
+
+                <p class="hoja-frase">
+                    Con mucha alegría queremos que formen parte de este día
+                    tan especial.
+                </p>
+
+                <button
+                    class="flecha-scroll"
+                    type="button"
+                    data-destino="hoja-3"
+                    aria-label="Continuar a la hoja 3">
+                    <span>↓</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             HOJA 3 - NUESTRA BODA
+        ========================================== -->
+
+<section id="hoja-3" class="hoja hoja-3">
+
+    <div class="contenido-hoja historia-contenido">
+
+        <span class="adorno historia-adorno">❦</span>
+
+        
+
+        <h2 class="titulo-seccion historia-titulo">
+            Nuestra Boda
+        </h2>
+
+        <p class="frase-historia">
+            “Dios puso amor en nuestros corazones,
+            y hoy damos el paso de unir nuestras vidas.”
+        </p>
+
+        <div class="foto-historia">
+            <div class="marco-historia">
+                <img
+                    src="assets/images/historia.jpg"
+                    alt="Maricarmen y José Armando">
+            </div>
+        </div>
+
+        <p class="frase-final historia-nombres">
+            Maricarmen
+            <span>&amp;</span>
+            José Armando
+        </p>
+
+        <p class="historia-fecha">
+            26 de diciembre de 2026
+        </p>
+
+        <button
+            class="flecha-scroll"
+            type="button"
+            data-destino="hoja-4"
+            aria-label="Continuar a la hoja 4">
+
+            <span>↓</span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+        <!-- =========================================
+     HOJA 4 - PADRES Y PADRINOS
+========================================== -->
+
+<section id="hoja-4" class="hoja hoja-4">
+
+    <div class="hoja-overlay"></div>
+
+    <div class="hoja-contenido hoja-contenido-4">
+
+        
+
+        <h2 class="hoja-titulo hoja-4-titulo">
+            Con la bendición de Dios
+            <span>y de nuestros padres</span>
+        </h2>
+
+        <p class="hoja-4-intro">
+            Tenemos el honor de invitarte
+            a celebrar nuestra unión.
+        </p>
+
+        <div class="familias">
+
+            <div class="familia-bloque">
+                <h3>Padres de la Novia</h3>
+
+                <p>Rafael Aboytes Paredes</p>
+                <span>&amp;</span>
+                <p>Mónica Paredes López</p>
+            </div>
+
+            <div class="familia-separador" aria-hidden="true"></div>
+
+            <div class="familia-bloque">
+                <h3>Padres del Novio</h3>
+
+                <p>Armando Arvizu Ortega</p>
+                <span>&amp;</span>
+                <p>María Teresa Jiménez Almanza</p>
+            </div>
 
         </div>
 
-    </section>
+        <div class="padrinos-bloque">
 
+            <span class="padrinos-adorno">✦</span>
+
+            <h3>
+                Con la compañía de nuestros padrinos
+            </h3>
+
+            <p>
+                Myriam Vásquez de Arvizu
+                <span>&amp;</span>
+                Liborio Arvizu
+            </p>
+
+        </div>
+
+        <button
+            class="flecha-scroll"
+            type="button"
+            data-destino="hoja-5"
+            aria-label="Continuar a la hoja 5">
+
+            <span>↓</span>
+
+        </button>
+
+</div>
+
+</section>
+
+    <!-- =========================================
+     HOJA 5 - CEREMONIA Y RECEPCIÓN
+========================================== -->
+
+<section id="hoja-5" class="hoja hoja-5">
+
+    <div class="hoja-contenido-5">
+
+        <header class="hoja-5-encabezado">
+
+            <p class="hoja-5-etiqueta">
+                El gran día
+            </p>
+
+            <h2 class="hoja-5-titulo">
+                Ceremonia
+                <span>&amp;</span>
+                Recepción
+            </h2>
+
+            <p class="hoja-5-intro">
+                Acompáñanos a celebrar el comienzo
+                de nuestra vida juntos.
+            </p>
+
+        </header>
+
+        <div class="eventos-boda">
+
+            <article class="evento-tarjeta">
+
+                <div class="evento-icono" aria-hidden="true">
+                    ✦
+                </div>
+
+                <p class="evento-etiqueta">
+                    Ceremonia
+                </p>
+
+                <h3>
+                    Parroquia San Miguel
+                </h3>
+
+                <p class="evento-fecha">
+                    26 de diciembre de 2026
+                </p>
+
+                <p class="evento-hora">
+                    3:30 p.m.
+                </p>
+
+                <a
+                    class="evento-boton"
+                    href="#"
+                    aria-label="Ver ubicación de la ceremonia">
+
+                    Ver ubicación
+
+                </a>
+
+            </article>
+
+            <div
+                class="eventos-separador"
+                aria-hidden="true">
+            </div>
+
+            <article class="evento-tarjeta">
+
+                <div class="evento-icono" aria-hidden="true">
+                    ✦
+                </div>
+
+                <p class="evento-etiqueta">
+                    Recepción
+                </p>
+
+                <h3>
+                    Salón de Beto
+                </h3>
+
+                <p class="evento-fecha">
+                    26 de diciembre de 2026
+                </p>
+
+                <p class="evento-hora">
+                    4:30 p.m.
+                </p>
+
+                <a
+                    class="evento-boton"
+                    href="https://maps.app.goo.gl/D6Kn14RGwnbtrB1g9"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Cómo llegar a la recepción">
+
+                    Cómo llegar
+
+                </a>
+
+            </article>
+
+        </div>
+
+        <button
+            class="flecha-scroll"
+            type="button"
+            data-destino="hoja-6"
+            aria-label="Continuar a la hoja 6">
+
+            <span>↓</span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+        <!-- ======================================
+             HOJA 6 — AGRADECIMIENTO
+        ======================================= -->
+
+        <section
+            class="hoja hoja-6"
+            id="hoja-6"
+            data-hoja="6"
+        >
+
+            <div class="hoja-overlay"></div>
+
+            <div class="hoja-contenido hoja-contenido-6">
+
+                <!-- Fotografía final pendiente -->
+
+                <p class="hoja-etiqueta">
+                    Gracias por acompañarnos
+                </p>
+
+                <h2 class="hoja-titulo">
+                    Los esperamos con mucho cariño
+                </h2>
+
+                <p class="hoja-texto">
+                    Será un honor compartir con ustedes el comienzo de esta
+                    nueva etapa de nuestras vidas.
+                </p>
+
+                <p class="despedida-nombres">
+                    Maricarmen
+                    <span>&</span>
+                    José Armando
+                </p>
+
+                <p class="despedida-fecha">
+                    26 · 12 · 2026
+                </p>
+
+                <button
+                    class="boton-volver"
+                    type="button"
+                    data-destino="portada"
+                >
+                    Volver al inicio
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
     <script src="js/script.js"></script>
 
 </body>

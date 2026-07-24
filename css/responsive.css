@@ -1,1 +1,55 @@
-portada.jpg
+@media (max-width: 900px) {
+    .overlay h1 {
+        font-size: 3.2rem;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    #inicio {
+        padding: 16px;
+    }
+
+    .overlay {
+        padding: 20px 16px;
+    }
+
+    .overlay h2 {
+        font-size: 1.8rem;
+    }
+
+    .overlay h1 {
+        font-size: 2.4rem;
+    }
+
+    .overlay p {
+        font-size: 1.1rem;
+        margin-bottom: 24px;
+    }
+
+    #abrir {
+        padding: 14px 34px;
+        font-size: 1rem;
+    }
+
+    .invitacion {
+        padding: 16px 16px 48px;
+        margin-top: -20px;
+    }
+
+    .card {
+        padding: 24px 20px;
+    }
+
+    .time-box {
+        min-width: 84px;
+        padding: 12px 10px;
+    }
+
+    .time-box span {
+        font-size: 1.6rem;
+    }
+}
