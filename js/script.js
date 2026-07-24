@@ -4,6 +4,60 @@
 ===================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
+    /* =================================================
+   CUENTA REGRESIVA DE LA BODA
+================================================= */
+
+const fechaBoda = new Date("2026-12-26T15:30:00-06:00").getTime();
+
+const diasElemento = document.getElementById("dias");
+const horasElemento = document.getElementById("horas");
+const minutosElemento = document.getElementById("minutos");
+const segundosElemento = document.getElementById("segundos");
+
+function actualizarCuentaRegresiva() {
+    const ahora = Date.now();
+    const distancia = fechaBoda - ahora;
+
+    if (
+        !diasElemento ||
+        !horasElemento ||
+        !minutosElemento ||
+        !segundosElemento
+    ) {
+        return;
+    }
+
+    if (distancia <= 0) {
+        diasElemento.textContent = "00";
+        horasElemento.textContent = "00";
+        minutosElemento.textContent = "00";
+        segundosElemento.textContent = "00";
+        return;
+    }
+
+    const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+    const horas = Math.floor(
+        (distancia % (1000 * 60 * 60 * 24)) /
+        (1000 * 60 * 60)
+    );
+    const minutos = Math.floor(
+        (distancia % (1000 * 60 * 60)) /
+        (1000 * 60)
+    );
+    const segundos = Math.floor(
+        (distancia % (1000 * 60)) /
+        1000
+    );
+
+    diasElemento.textContent = String(dias).padStart(2, "0");
+    horasElemento.textContent = String(horas).padStart(2, "0");
+    minutosElemento.textContent = String(minutos).padStart(2, "0");
+    segundosElemento.textContent = String(segundos).padStart(2, "0");
+}
+
+actualizarCuentaRegresiva();
+setInterval(actualizarCuentaRegresiva, 1000);
  /* =================================================
    NAVEGACIÓN ENTRE HOJAS
 ================================================= */
@@ -37,13 +91,28 @@ botonesNavegacion.forEach((boton) => {
     document.querySelector(".hoja-2");
 
     if (botonAbrir && invitacion) {
-        botonAbrir.addEventListener("click", () => {
-            invitacion.scrollIntoView({
-                behavior: "smooth",
-                block: "start"
+    botonAbrir.addEventListener("click", () => {
+
+        // Reproducir música
+        const musica = document.getElementById("musicaFondo");
+
+        if (musica) {
+            musica.volume = 0.25;
+
+            musica.play().catch(error => {
+                console.log("No fue posible reproducir la música:", error);
             });
+        }
+
+        // Ir a la invitación
+        invitacion.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
         });
-    }
+
+    });
+}
+
 
 
     /* =================================================

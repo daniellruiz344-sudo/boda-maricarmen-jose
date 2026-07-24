@@ -1361,3 +1361,450 @@ main {
     background: #b88c32;
     text-decoration: none;
 }
+/* =========================================
+   HOJA 5 - TARJETAS PREMIUM
+========================================= */
+
+.eventos-boda {
+    display: grid;
+    gap: 34px;
+    margin: 42px auto 0;
+}
+
+.evento-tarjeta {
+    position: relative;
+    padding: 42px 28px 36px;
+    background: rgba(255, 253, 248, 0.97);
+    border: 1px solid rgba(184, 140, 50, 0.62);
+    border-radius: 24px;
+    box-shadow:
+        0 16px 34px rgba(49, 68, 56, 0.11);
+    text-align: center;
+    overflow: hidden;
+}
+
+.evento-tarjeta::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid rgba(184, 140, 50, 0.25);
+    border-radius: 17px;
+    pointer-events: none;
+}
+
+.evento-tarjeta > * {
+    position: relative;
+    z-index: 2;
+}
+
+.evento-icono {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    display: grid;
+    place-items: center;
+    color: #b88c32;
+    border: 1px solid rgba(184, 140, 50, 0.48);
+    border-radius: 50%;
+    font-size: 1.15rem;
+}
+
+.evento-etiqueta {
+    margin: 0 0 10px;
+    color: #b88c32;
+    font-size: 0.82rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.evento-tarjeta h3 {
+    margin: 0 0 20px;
+    color: #314438;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.9rem, 5vw, 2.5rem);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.evento-fecha,
+.evento-hora {
+    margin: 8px 0;
+    color: #59635c;
+    font-size: 1.08rem;
+    line-height: 1.45;
+}
+
+.evento-hora {
+    color: #314438;
+    font-size: 1.22rem;
+    font-weight: 600;
+}
+
+.evento-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 180px;
+    margin-top: 22px;
+    padding: 13px 24px;
+    color: #fffdf8 !important;
+    background: linear-gradient(
+        135deg,
+        #c69a3a,
+        #a97925
+    );
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    box-shadow:
+        0 10px 22px rgba(184, 140, 50, 0.24);
+    text-decoration: none;
+    font-size: 0.92rem;
+    letter-spacing: 0.05em;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        filter 0.3s ease;
+}
+
+.evento-boton:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 15px 28px rgba(184, 140, 50, 0.32);
+    filter: brightness(1.05);
+}
+
+.eventos-separador {
+    position: relative;
+    width: 120px;
+    height: 1px;
+    margin: 0 auto;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #b88c32,
+        transparent
+    );
+}
+
+.eventos-separador::after {
+    content: "◆";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    padding: 0 8px;
+    color: #b88c32;
+    background: #fffdf8;
+    font-size: 0.58rem;
+    transform: translate(-50%, -50%);
+}
+
+.hoja-5 .flecha-scroll {
+    margin-top: 36px;
+}
+/* =========================================
+   AJUSTES FINALES - HOJA 5
+========================================= */
+
+.hoja-5-encabezado {
+    margin-bottom: 36px;
+}
+
+.hoja-5-titulo {
+    font-size: clamp(2.6rem, 7vw, 3.8rem);
+    line-height: 1.02;
+}
+
+.hoja-5-titulo span {
+    margin: 4px 0;
+    font-size: 0.66em;
+}
+
+.hoja-5-intro {
+    max-width: 390px;
+    font-size: 1.08rem;
+    line-height: 1.55;
+}
+
+.eventos-boda {
+    gap: 38px;
+    margin-top: 36px;
+}
+
+.evento-tarjeta {
+    padding: 38px 26px 34px;
+}
+
+.evento-tarjeta h3 {
+    font-size: clamp(1.8rem, 5vw, 2.35rem);
+}
+
+.evento-icono {
+    width: 52px;
+    height: 52px;
+}
+
+.eventos-separador {
+    width: 140px;
+}
+
+.hoja-5 .flecha-scroll {
+    margin-top: 42px;
+}
+/* =========================================
+   CUENTA REGRESIVA - HOJA 6
+========================================= */
+
+.hoja-6 .countdown-panel{
+    margin:45px auto;
+    text-align:center;
+}
+
+.hoja-6 .countdown-panel h3{
+    font-family:"Cormorant Garamond",serif;
+    font-size:2rem;
+    color:#314438;
+    margin-bottom:30px;
+}
+
+.hoja-6 .countdown{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.hoja-6 .time-box{
+
+    background:#fffdf9;
+
+    border:1px solid rgba(184,140,50,.35);
+
+    border-radius:22px;
+
+    padding:22px 10px;
+
+    box-shadow:
+        0 15px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+}
+
+.hoja-6 .time-box:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 20px 35px rgba(184,140,50,.18);
+}
+
+.hoja-6 .time-box span{
+
+    display:block;
+
+    font-size:2.8rem;
+
+    font-weight:700;
+
+    color:#314438;
+
+    font-family:"Cormorant Garamond",serif;
+}
+
+.hoja-6 .time-box small{
+
+    display:block;
+
+    margin-top:8px;
+
+    font-size:.85rem;
+
+    letter-spacing:.15em;
+
+    color:#b88c32;
+
+    text-transform:uppercase;
+}
+
+@media(max-width:700px){
+
+.hoja-6 .countdown{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+/* =========================================
+   HOJA 6 - CONFIRMACIÓN Y DESPEDIDA
+========================================= */
+
+.confirmacion-asistencia {
+    margin: 42px auto 36px;
+    text-align: center;
+}
+
+.confirmacion-asistencia p {
+    max-width: 430px;
+    margin: 0 auto 22px;
+    color: #59635c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.25rem;
+    line-height: 1.55;
+}
+
+.boton-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 270px;
+    padding: 15px 28px;
+    color: #fffdf8 !important;
+    background: linear-gradient(
+        135deg,
+        #c69a3a,
+        #a97925
+    );
+    border: 1px solid rgba(255, 255, 255, 0.42);
+    border-radius: 999px;
+    box-shadow: 0 12px 26px rgba(184, 140, 50, 0.28);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        filter 0.3s ease;
+}
+
+.boton-whatsapp:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 17px 32px rgba(184, 140, 50, 0.36);
+    filter: brightness(1.06);
+}
+
+.hoja-6-cierre {
+    margin: 42px auto 0;
+    text-align: center;
+}
+
+.despedida-frase {
+    margin-bottom: 18px;
+    color: #59635c;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.despedida-nombres {
+    margin: 0;
+    color: #314438 !important;
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.2rem, 6vw, 3.3rem);
+    line-height: 1.1;
+}
+
+.despedida-nombres span {
+    display: inline-block;
+    margin: 0 9px;
+    color: #b88c32 !important;
+    font-style: italic;
+}
+
+.despedida-fecha {
+    margin: 14px 0 28px;
+    color: #b88c32 !important;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+}
+
+.boton-inicio {
+    padding: 11px 24px;
+    color: #314438;
+    background: transparent;
+    border: 1px solid rgba(184, 140, 50, 0.65);
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.boton-inicio:hover {
+    color: #fffdf8;
+    background: #b88c32;
+    transform: translateY(-3px);
+}
+/* =========================================
+   AJUSTES FINALES - HOJA 6
+========================================= */
+
+.confirmacion-asistencia {
+    margin-bottom: 52px;
+}
+
+.boton-whatsapp::before {
+    content: "✆";
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+.hoja-6 .countdown-panel {
+    margin-top: 50px;
+}
+
+.hoja-6-cierre {
+    margin-top: 34px;
+}
+
+.boton-inicio {
+    padding: 13px 28px;
+    font-size: 1rem;
+}
+
+.hoja-6 .flecha-scroll {
+    display: none;
+}
+/* ==========================
+   BOTÓN DE MÚSICA
+========================== */
+
+.boton-musica{
+    position:fixed;
+    top:20px;
+    right:20px;
+
+    background:rgba(255,255,255,.92);
+    color:#7a5b2e;
+
+    border:2px solid #d4af37;
+
+    padding:12px 18px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.20);
+
+    transition:.3s;
+
+    z-index:9999;
+}
+
+.boton-musica:hover{
+
+    transform:scale(1.06);
+
+    background:#d4af37;
+
+    color:white;
+
+}
